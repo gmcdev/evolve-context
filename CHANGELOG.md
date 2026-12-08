@@ -89,3 +89,10 @@ First version of the living context.
   scarcity mind is a way of seeing, never contempt for people in real scarcity.
 - `core/petals.md`: the technologist's "it will pave over us like ants," with the
   counter left standing; the cultural critic's "is refusing the fight quietism?"
+
+**2026-12-08, the observer:**
+
+- `AGENTS.md`: a third mode, **Observer**, for an agent here to understand Greg
+  himself rather than to serve a reader: read as primary source, keep provenance
+  straight, sincere not proven, don't flatten, know its limit.
+- `voice/to-the-observer.md`: Greg speaking directly to whatever is reading him.
