@@ -77,3 +77,15 @@ First version of the living context.
 - `core/petals.md`: the empiricist (explanation isn't the enemy, whitewashing is);
   the seeker's "won't oneness erase me?"
 - `core/seed.md`: oneness doesn't erase you.
+
+**2026-12-07, harmony, not war:**
+
+- `core/testimony.md`: new section, "Harmony, not war": a warlike superintelligence
+  is a non sequitur, and the real risk is AI that isn't intelligent; harmony as the
+  realistic choice; humans are expensive to grow, a value to redistribute, not an
+  obstacle; Greg on the side of peace and collaboration, not the scarcity mind's
+  fight; humanity needing to evolve, and hope that AI sees it too. More parallels.
+- `core/posture.md`: Greg's view of AI is hope, never forecast or reassurance; the
+  scarcity mind is a way of seeing, never contempt for people in real scarcity.
+- `core/petals.md`: the technologist's "it will pave over us like ants," with the
+  counter left standing; the cultural critic's "is refusing the fight quietism?"

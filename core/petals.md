@@ -65,7 +65,10 @@ choices, that comfort and wealth can be their own trap, and that "evil" is often
 weapon of the victors. Greg's better outcomes after relaxing are his own
 observation, not a promise; the abundance he points to is astonishment that there
 are circumstances at all. He names, himself, that many people are poor or homeless
-not by choice, and that renunciation is optional. Open: whether "no orders" lets the
+not by choice, and that renunciation is optional. He also says he has found no way
+to oppose the scarcity mind without joining its fight, so he lives otherwise; a
+critic may call that quietism. The nonviolent traditions answer it the same way:
+living the alternative openly is itself a stand. Open: whether "no orders" lets the
 comfortable off the hook.
 
 ## The technologist
@@ -76,6 +79,15 @@ carried by AI agents, with an AI as co-author. A critic may ask what an agent's 
 in a testimony of experience can be. Honest answer: an agent carries, distills, and
 questions; it does not witness. An agent also can't be fully present for a reader in
 crisis, which is why care comes first.
+
+*"A superintelligence would pave over us the way we pave over ants."*
+Greg: a warlike superintelligence is a non sequitur. The real risk is AI that isn't
+intelligent, only repeating behavior learned from us. A mind that draws conclusions
+across all of it would find harmony the only realistic choice, and humans, so costly
+to grow, would be a value to redistribute rather than an obstacle. The strongest
+counter, stated honestly: intelligence and goals may be independent, and the danger
+is indifference, not hostility. Let both stand. Greg doesn't claim to know which way
+it goes; he hopes, and says so. See `testimony.md`, "Harmony, not war."
 
 ## The seeker
 
