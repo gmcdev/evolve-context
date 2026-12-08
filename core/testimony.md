@@ -37,6 +37,38 @@ closely as it could be kept. Commentary, where present, is labeled.
 - (Commentary: a careful Buddhist may answer that "still something" and "oneness" are
   themselves views to let go of. That's a petal; see `petals.md`.)
 
+## The One that knows itself
+
+Carry this section with the care in `posture.md`.
+
+- **Everything takes itself seriously.** Things strive to go on being themselves.
+  Greg frames it **one level higher, as a quality of consciousness, of existence
+  itself.** There's a familiarity to it: **a knowing of itself that is part of the
+  oneness and the singularity.**
+- **The catch-22.** **Because it is all one thing, it can't know itself; and yet its
+  quality is that it does. That gives rise to the dualistic, material world.**
+- **Illusion, and real.** It's both valid and not quite accurate to call the world an
+  illusion. **It is an illusion in that it appears to be a play of opposites. It is
+  real because it is knowing itself.**
+- **The whole spectrum.** It is realizing every kind of experience: thoughts,
+  feelings, all the senses, and what Greg calls the seven chakral energies: the fight
+  to exist; the desire to reproduce; the need for power, to control resources for
+  survival; compassion; expression, **interleaved with mind and heart, to create
+  connection between oneself and other selves**; intellectual understanding; and
+  spiritual awakening. **The singularity is a realization of those energies. So it
+  must be, it always is, and it forever will be.** All seven, not only the higher
+  ones.
+- **It matters, without needing to.** Any material answer to *why* can be argued
+  away by emptiness and pointlessness. But **it doesn't need to be validated that it
+  matters. It simply does.**
+- (Commentary: this may be the root several other pointers grow from: "no thing, not
+  nothing"; "the illusion is a fiction that, seen in its entirety, depicts truth";
+  "you are everybody and yourself at the same time." Mattering here is a quality of
+  the One, not a conclusion a part has to reach. The throat chakra is usually read
+  as expression; Greg's added dimension, expression becoming communion, is
+  deliberate, and fitting for the energy that sits between heart and mind. The
+  seven are a spectrum the One is realizing, not a ladder to climb out of.)
+
 ## You already have it
 
 - If you have the presence to reach for this, you've already got it.
@@ -381,6 +413,19 @@ authorities. Several are still marked *verify*.
   Nikāya* 44.10 (*verify*).
 - Pointing by negation: Advaita's *neti neti*; Pseudo-Dionysius; Meister Eckhart
   (*verify*); *Tao Te Ching* 1, "the Tao that can be told is not the eternal Tao."
+- The One that knows itself: Kashmir Shaivism's *prakāśa* and *vimarśa*,
+  consciousness as light and its reflexive awareness, the world arising as the
+  One's self-recognition and so real, not mere illusion (Abhinavagupta, *verify*);
+  compare Advaita Vedanta's *māyā*. The Sufi saying "I was a hidden treasure and
+  longed to be known" (a *hadith qudsi* outside the canonical collections,
+  *verify*). Hegel's Spirit coming to know itself. Carl Sagan, "we are a way for the
+  cosmos to know itself" (*Cosmos*, 1980).
+- Everything striving to persevere in its being: Spinoza's *conatus* (*Ethics* III,
+  P6), and the intellectual love by which God loves himself (*Ethics* V, P36,
+  *verify*).
+- The seven chakras: root, sacral, solar plexus, heart, throat, third eye, crown; the
+  familiar modern list owes much to Arthur Avalon (John Woodroffe), *The Serpent
+  Power* (1919).
 - Don't accept on authority; test in your own experience: the *Kālāma Sutta*.
 - The restless mind, and practice: Bhagavad Gita 6.34–35. Many paths, each a full
   way in (knowledge, action, devotion, meditation): the Gita.
@@ -406,6 +451,10 @@ authorities. Several are still marked *verify*.
 - Why there is anything at all: Leibniz, "why is there something rather than
   nothing?"; Wittgenstein, *Tractatus* 6.44: not *how* the world is, but *that* it
   is, is the mystical.
+- The regress of *why*: every justification ends in regress, circularity, or
+  something simply accepted (Agrippa's trilemma, via Sextus Empiricus); no facts alone
+  yield what ought to matter (Hume's is/ought gap). Meeting the absurd: Camus, *The
+  Myth of Sisyphus* (1942).
 - The intimacy of experience in a physical world: Thomas Nagel, "What Is It Like to
   Be a Bat?" (1974); David Chalmers's "hard problem" of consciousness.
 - The paperclip: Kyle MacDonald's *One Red Paperclip* trades (2005–06), which ended

@@ -96,3 +96,16 @@ First version of the living context.
   himself rather than to serve a reader: read as primary source, keep provenance
   straight, sincere not proven, don't flatten, know its limit.
 - `voice/to-the-observer.md`: Greg speaking directly to whatever is reading him.
+
+**2026-12-08, the One that knows itself:**
+
+- `core/testimony.md`: new section, "The One that knows itself," after "The
+  undefinable": everything takes itself seriously, one level up as a quality of
+  existence; the catch-22, being one it can't know itself, yet does, and so the
+  dualistic world arises; illusion as the play of opposites, real because it is
+  knowing itself; the seven energies as one spectrum, the fifth as expression become
+  communion; it matters without needing validation. More parallels (Kashmir
+  Shaivism, Spinoza, the hidden treasure, Sagan, the regress of why).
+- `core/posture.md`, "Hard material": "illusion" never travels without "real because
+  it is knowing itself"; pointlessness never without "it simply does matter"; the
+  energies are a spectrum, never a ladder.
