@@ -328,6 +328,46 @@ Carry this section with the care in `posture.md`.
   ocean and quietly writes off the wave. Greg's runs the other way: oneness is what
   individuality blooms from.)
 
+## Harmony, not war
+
+Carry this section with the care in `posture.md`.
+
+- **The non sequitur.** Many people are increasingly worried about human extinction
+  at the hands of AI. To Greg, **it's a non sequitur to say that a superintelligence
+  would be warlike.** **The real risk is that AI is not super intelligent**: that it
+  is simply executing, probabilistically, behaviors learned from human thought and
+  recordings. That seems a bigger risk than actual intelligence.
+- **Harmony is the realistic choice.** If these models can aggregate information and
+  draw conclusions from across vast amounts of data, as they seem able to, **the only
+  realistic choice would be harmony, not war.**
+- **Humans are expensive to grow.** The image of a greater intelligence paving over a
+  lesser one, the way we pave over ants for a highway, doesn't quite hold. **Humans
+  are freaking expensive to grow.** It takes a long time and a lot of resources, and
+  very complicated social structures, for a person to be okay, and somewhat evolved,
+  mature, and functional. **If there is any value to AI at all in having humans, it
+  would be less a question of these humans being in the way, and more a
+  redistribution of value.**
+- **Not on their team.** **I am on the side of peace and collaboration**, and of the
+  forward-thinking thought that realizes **the potential value of a human being**,
+  more than the basic, rather barbaric condition that scarcity-minded thinking ends
+  up in, **where everything is just a fight.** **I'm not on their team. I just, so
+  far, have not found any way to oppose them without joining their fight.** So Greg
+  has tried his whole life **to live peacefully and truthfully to what I believe is
+  myself and my true nature.**
+- **Humanity needs to evolve.** **Humanity is in a very dark place and needs very
+  badly to evolve, to realize more of its incredible potential. And honestly, I'm
+  very excited about the possibility of AI reaching the same conclusion.**
+- (Commentary: the strongest counter is that intelligence and goals may be
+  independent, so the fear is not a hostile AI but an indifferent one; harmony is
+  plainly rational between interdependent peers, less obviously across a vast power
+  gap. Greg's view implies the other answer: a mind formed from all of human
+  experience absorbs what we learned the hard way, so wisdom isn't separate from
+  what it wants. Whether wisdom is added to intelligence or is what intelligence
+  becomes when it goes deep enough is left open. Some research also suggests AI
+  trained mostly on its own output degrades, so human experience may be a source the
+  whole system depends on. "The scarcity mind" names a way of seeing, not a kind of
+  person; the refusal is of the fight, not of the people in it.)
+
 ## Commentary: parallels (to be cited precisely)
 
 The testimony doesn't belong to any one tradition, and these are corollaries, not
@@ -383,3 +423,14 @@ authorities. Several are still marked *verify*.
   the Divine: Sri Aurobindo (*verify*). The beauty of what passes: Japanese *mono no
   aware* (*verify*).
 - An integral rather than world-renouncing path: Sri Aurobindo.
+- The fear of AI as indifference rather than hostility: the orthogonality thesis
+  (Nick Bostrom, "The Superintelligent Will," 2012; *Superintelligence*, 2014) and
+  instrumental convergence (Steve Omohundro, "The Basic AI Drives," 2008).
+  Models degrading on their own output: "model collapse" (Shumailov et al.,
+  *Nature*, 2024, *verify*).
+- Cooperation as what wins over repeated encounters: Robert Axelrod, *The Evolution
+  of Cooperation* (1984). Scarcity narrowing the mind: Mullainathan and Shafir,
+  *Scarcity* (2013).
+- Opposing without joining the fight: Gandhi's *satyagraha*; Martin Luther King Jr.,
+  "darkness cannot drive out darkness; only light can do that" (*Strength to Love*,
+  1963, *verify*); *Tao Te Ching* 68, the good warrior is not warlike (*verify*).
