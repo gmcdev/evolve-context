@@ -138,3 +138,14 @@ First version of the living context.
 - `core/posture.md`: healing stories are testimony, never treatment, and never a
   theory that illness comes from wrong thinking; Greg's own path (substances,
   relationships) is his, never a lesson aimed at a reader.
+
+**2026-12-08 (evening), questions before theater:**
+
+- `core/testimony.md`, "The healer's attention": expanded with the visit itself:
+  simple, compassionate questions first; the theater of the herb vials, which Greg
+  was disdainful of even in the room; "one person to another"; "that may have just
+  been this person, but it worked." More parallels (Kaptchuk on a clinician's
+  warmth; Buber's *I and Thou*).
+- `core/petals.md`: new petal, **the clinician**: Western doctors ask those
+  questions too, given the time; Greg agrees, having since seen the same care at a
+  fine Western clinic; the limit is process and bandwidth, not the science.
