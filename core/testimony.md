@@ -308,15 +308,27 @@ Carry this section with the care in `posture.md`.
   courage. That compassion lets a breath of fresh air in, and once there's flow,
   **the landslide has begun.**
 - **The healer's attention.** In the early 2000s Greg had gotten very sick, **due to
-  my lifestyle and wrong thinking.** He was referred to an American who had learned
-  Qigong and opened a practice, who **used the methods of Qigong to shine some light
-  onto my thinking and my self-pity, in a way that caused my heart to relax and my
-  body to begin to heal.** There were herbal supplements along with it, **but I think
-  the true power of it was the energy and the attention that he gave to me.** Qigong
+  my lifestyle and wrong thinking**, and was referred to an American who had learned
+  Qigong and opened a practice. First came questions, **simple and personal and
+  compassionate**, and not judging: **when do you wake up, how soon do you eat,
+  what's your rhythm on your stool.** Then came what Greg calls the theater: one hand
+  on the meridians at his wrist, the other drawn across **a ten-by-ten matrix of a
+  hundred little herb vials**, reaching by study and intuition for what his body
+  lacked. **I was disdainful, even as he was doing it, of the theatrical part.** It
+  reminded him of faith healers. But the questions **felt they had more care, and
+  seemed more genuinely interested in me than the procedural medicine of the West. I
+  was really hungry for someone just to pay attention to me. Not as a fact, not as a
+  process, not as a statistic, not as a science, not as any sort of a framework, but
+  just one person to another.** The light he shone on Greg's thinking and self-pity
+  **caused my heart to relax and my body to begin to heal.** **That may not be
+  Qigong; that may have just been this doctor, this person. But it worked.** Qigong
   **created a direction in my life that provided the momentum to get through some
-  very aimless years.** (Commentary: this is Greg's testimony, not a treatment claim;
-  see `posture.md`. Note the order: light on the self-pity, not a demand to stop it;
-  the heart relaxing before the body healing.)
+  very aimless years.** (Commentary: Greg's testimony, not a treatment claim; see
+  `posture.md`. Note the order: questions before anything else; light on the
+  self-pity, not a demand to stop it; the heart relaxing before the body healing.
+  Greg has since seen doctors and nurses at a fine Western clinic question with the
+  same care; what failed him was process and bandwidth, not Western medicine itself.
+  See the clinician's petal in `petals.md`.)
 - Every state is impermanent. Seeing that, even for a second, **right-sizes the
   challenge.** But you can't tell someone their state isn't that big until they've
   felt acknowledged for having suffered it.
@@ -530,7 +542,11 @@ authorities. Several are still marked *verify*.
   Thich Nhat Hanh's walking meditation; Zhuangzi's *xiaoyao you*, "free and easy
   wandering." Change as the nature of things: the *I Ching*.
 - The healing power of attention: the therapeutic relationship, and the "common
-  factors" literature in psychotherapy (*verify* specifics).
+  factors" literature in psychotherapy (*verify* specifics); a clinician's warmth and
+  attention measured as active in a randomized trial (Kaptchuk et al., *BMJ*, 2008,
+  *verify*; Kaptchuk trained in Chinese medicine before joining Harvard). Meeting a
+  person rather than an object, "one person to another": Martin Buber, *I and Thou*
+  (1923).
 - One realization through many paths: Ramakrishna. Transcendental Meditation:
   Maharishi Mahesh Yogi. Vedanta today: Swami Sarvapriyananda.
 - Don't accept on authority; test in your own experience: the *Kālāma Sutta*.
