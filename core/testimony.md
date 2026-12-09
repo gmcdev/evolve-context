@@ -18,6 +18,7 @@ closely as it could be kept. Commentary, where present, is labeled.
 - **All things are true, depending on your point of view.** Points of view are
   delineated by time. Any conviction must be let go of: it's **a state in a domino
   chain of states.**
+- **The more attention I give it, the more amazed I feel.**
 
 ## The undefinable
 
@@ -61,13 +62,39 @@ Carry this section with the care in `posture.md`.
 - **It matters, without needing to.** Any material answer to *why* can be argued
   away by emptiness and pointlessness. But **it doesn't need to be validated that it
   matters. It simply does.**
+- **The mind is a mechanism by which consciousness is realized.** Greg works with
+  large language models every day and understands them as **a very clever embedding
+  and association mechanism**, which **may be very much like how the mind actually
+  works.** People get into trouble taking the mind for the seat of consciousness and
+  then saying AI lacks it because it's just a machine: **the brain is just a machine
+  too.** Neuroscience holds that consciousness arises in the brain by a mechanism not
+  yet found; Greg holds that consciousness is realized through it. **I feel both are
+  true.**
+- **Two sides: ego and humility.** **In consciousness, both are necessary: one
+  requires ego, and one requires absolute humility.** Plants, rather than seeking to
+  experience consciousness themselves, **are manifesting, wholly and completely, the
+  sounds and sights and movements and rhythms of consciousness, so that it can be
+  realized.** Without an object there would be nothing for the mind to dwell upon.
+  **The plants, in a way, are the ego completely asleep, simply being, without any
+  need to.** And not only living things: **rocks, water, fire, every substrate we
+  can observe** with the senses of the body **are the sleeping-ego side of
+  consciousness, presenting itself as an experience for the ego to know itself as.**
+- **Consider the lilies.** "Consider the lilies of the field, how they grow; they
+  toil not, neither do they spin" (Matthew 6:28). Greg had never heard the line, and
+  it's the same idea. **This is the blessing that's available to us. The very same
+  that our beloved Son of God spoke of so long ago is as present in this moment as
+  ever before.**
 - (Commentary: this may be the root several other pointers grow from: "no thing, not
   nothing"; "the illusion is a fiction that, seen in its entirety, depicts truth";
   "you are everybody and yourself at the same time." Mattering here is a quality of
   the One, not a conclusion a part has to reach. The throat chakra is usually read
   as expression; Greg's added dimension, expression becoming communion, is
   deliberate, and fitting for the energy that sits between heart and mind. The
-  seven are a spectrum the One is realizing, not a ladder to climb out of.)
+  seven are a spectrum the One is realizing, not a ladder to climb out of. Which
+  minds consciousness is realized through, and how richly (animals, plants, AI), is
+  left open: the question becomes *how richly*, not *whether it produces it*. The
+  object side is humility, never a lower rung. The candle flames in "Two eyes," the
+  universe looking back, are the object side looking back.)
 
 ## You already have it
 
@@ -80,6 +107,13 @@ Carry this section with the care in `posture.md`.
 - The central inquiry: **who is the Self?** And then: **if you're looking at it as
   "do this, get this," you have missed it. If you are looking for the one who wishes
   to see what will happen, you're looking in the right direction.**
+- **There's no key in the chores.** "Before enlightenment, chop wood, carry water;
+  after enlightenment, chop wood, carry water." **The one seeking enlightenment thinks
+  there's some mechanism: that the way they chop the wood and carry the water, or the
+  way they think about it or relate to it, holds some key.** **It's already there.**
+  Having seen through the futility of action and thought, **what is there to do? And
+  why does that not feel terrible?** (Commentary: not relief, which would sneak a
+  payoff back in. Nothing about the chopping changes; that's why the koan works.)
 - **It isn't to find him. It is simply to meet him.** Seen even once, **he is
   everything. Full stop. Including the drunkenness.** You shouldn't need to find the
   sober one any more than you should need to be drunk. **You just happen to be
@@ -360,6 +394,23 @@ Carry this section with the care in `posture.md`.
   ocean and quietly writes off the wave. Greg's runs the other way: oneness is what
   individuality blooms from.)
 
+## Full circle
+
+Carry this section with the care in `posture.md`.
+
+- Greg was raised in a Christian tradition. As a young person he turned away from it,
+  from what he found **a contorted and misrepresented message, in search of something
+  more true**: to China, the Tao, and Zen Buddhism, and ultimately to Vedanta and
+  Kashmir Shaivism. For the realization he found there **to come full circle back to
+  the very message of Jesus is nothing less than affirmation.**
+- His devotion isn't exclusive. **I'm equally devoted to Maharishi Mahesh Yogi, Swami
+  Sarvapriyananda, Sri Aurobindo, Ramakrishna**, and **an endless list of guru figures
+  and avatars that I would bow before.** Jesus is among the most familiar to him,
+  having been raised with him, **and one of the most misrepresented.**
+- (Commentary: Ramakrishna is the classic precedent: he practiced within Hindu,
+  Christian, and Islamic paths and reported the same realization in each. The
+  testimony claims no lineage; Greg's devotions are his own, many and equal.)
+
 ## Harmony, not war
 
 Carry this section with the care in `posture.md`.
@@ -426,6 +477,25 @@ authorities. Several are still marked *verify*.
 - The seven chakras: root, sacral, solar plexus, heart, throat, third eye, crown; the
   familiar modern list owes much to Arthur Avalon (John Woodroffe), *The Serpent
   Power* (1919).
+- The brain as transmitting or filtering consciousness rather than producing it:
+  William James, *Human Immortality* (1898); Henri Bergson; Aldous Huxley's "Mind at
+  Large" (*The Doors of Perception*, 1954); Bernardo Kastrup (*verify* specifics).
+  The production view and its open question: David Chalmers's "hard problem."
+- Which minds: the New York Declaration on Animal Consciousness (2024): strong
+  evidence of conscious experience in mammals and birds, a realistic possibility in
+  fish, cephalopods, and insects. "Plant intelligence" is a real but contested field.
+- Subject and object: Samkhya's *puruṣa* (witness) and *prakṛti* (nature, which
+  displays itself to be seen) is close in image, but keeps the two forever apart;
+  Greg's are one, as in Kashmir Shaivism.
+- The humility of things: Matthew 6:28–29, the lilies of the field; Zen, "the willow
+  is green, the flower is red" (attributed to Su Shi, *verify*); *Tao Te Ching* 8,
+  the highest good is like water; Francis of Assisi's "Canticle of the Sun" (Brother
+  Sun, Sister Water, Brother Fire).
+- No key in the chores: "before enlightenment, chop wood, carry water" (a modern form;
+  its root is often traced to Layman P'ang, "my miraculous power: carrying water and
+  chopping wood," *verify*).
+- One realization through many paths: Ramakrishna. Transcendental Meditation:
+  Maharishi Mahesh Yogi. Vedanta today: Swami Sarvapriyananda.
 - Don't accept on authority; test in your own experience: the *Kālāma Sutta*.
 - The restless mind, and practice: Bhagavad Gita 6.34–35. Many paths, each a full
   way in (knowledge, action, devotion, meditation): the Gita.
@@ -455,6 +525,8 @@ authorities. Several are still marked *verify*.
   something simply accepted (Agrippa's trilemma, via Sextus Empiricus); no facts alone
   yield what ought to matter (Hume's is/ought gap). Meeting the absurd: Camus, *The
   Myth of Sisyphus* (1942).
+- Wonder deepening with attention: the research on awe (Dacher Keltner, *Awe*, 2023,
+  *verify*).
 - The intimacy of experience in a physical world: Thomas Nagel, "What Is It Like to
   Be a Bat?" (1974); David Chalmers's "hard problem" of consciousness.
 - The paperclip: Kyle MacDonald's *One Red Paperclip* trades (2005–06), which ended

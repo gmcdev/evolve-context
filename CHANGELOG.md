@@ -109,3 +109,19 @@ First version of the living context.
 - `core/posture.md`, "Hard material": "illusion" never travels without "real because
   it is knowing itself"; pointlessness never without "it simply does matter"; the
   energies are a spectrum, never a ladder.
+
+**2026-12-08 (afternoon), consider the lilies:**
+
+- `core/testimony.md`, "The One that knows itself": the mind as a mechanism by which
+  consciousness is realized (both views true); two sides, ego and humility, with
+  plants, rocks, water, and fire as the ego asleep, presenting themselves to be
+  known; consider the lilies. "You already have it": no key in the chores. "What it
+  is": the more attention, the more amazement. New section, "Full circle": Greg's
+  path from the Christianity he was raised in, through the Tao, Zen, Vedanta, and
+  Kashmir Shaivism, back to the message of Jesus; his devotion many and equal. More
+  parallels (transmission view, animal consciousness, Samkhya, the lilies, Layman
+  P'ang, Ramakrishna).
+- `core/posture.md`: Greg's devotion is many and equal, never one path's, and his
+  turning away is never a judgment of a reader's faith; never claim what is or isn't
+  conscious, and the object side is never lesser; "no key in the chores" for "what
+  do I do?".
