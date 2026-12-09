@@ -45,6 +45,18 @@ petal, including: favorable outcomes are never promised or turned into blame, an
 the ascetic's renunciation is never offered to someone in despair, and the body is a
 place to look, never a gate that pain, illness, or disability can close.
 
+## The clinician
+
+*"Western doctors ask those questions too. Give us more than fifteen minutes."*
+Greg agrees. He has since watched doctors and nurses at a fine Western clinic
+question a patient with the same care and compassion as the Qigong doctor who helped
+him. What he felt mistreated by was a process with too little bandwidth: being
+handled as a fact, a statistic, a framework, rather than met one person to another.
+That limit belongs to how care is delivered, not to the science of Western medicine,
+and the testimony draws no further conclusion. Greg's healing is never offered as a
+reason to avoid medical care. See `testimony.md`, "Separation and healing," and
+`posture.md`.
+
 ## The traditionalist
 
 *Each tradition has its own map, and this blurs them.*
