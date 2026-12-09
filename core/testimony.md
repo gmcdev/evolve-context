@@ -164,6 +164,13 @@ Breathing is still to come.
   had in the body.** That relieves the mind too: the mind is concerned with its own
   continuation, and **every message of pain is a reminder that it is terminal, that
   it is finite.**
+- **Glide walking.** In some fantastic books on Qigong, Greg read that **arguably the
+  best Qigong practice you can possibly do is walking.** He was going through some
+  ecstatic transformations at the time, and got so excited he bought a domain,
+  glidewalking.com: **I was going to tell everybody that you could achieve
+  enlightenment through just walking.** (Commentary: Greg's "before," held with
+  affection. The walking was never wrong; the key was. See "There's no key in the
+  chores.")
 - **The body has two sides.** Thinking the Tao takes rigor: one idea, then its
   balanced opposite. In the body it's simpler. If your right elbow hurts, explore
   your left elbow in the same place: is it painful the same way? **In myself, and in
@@ -300,6 +307,16 @@ Carry this section with the care in `posture.md`.
   **the way you're stuck.** See yourself fully; accept, forgive, even celebrate your
   courage. That compassion lets a breath of fresh air in, and once there's flow,
   **the landslide has begun.**
+- **The healer's attention.** In the early 2000s Greg had gotten very sick, **due to
+  my lifestyle and wrong thinking.** He was referred to an American who had learned
+  Qigong and opened a practice, who **used the methods of Qigong to shine some light
+  onto my thinking and my self-pity, in a way that caused my heart to relax and my
+  body to begin to heal.** There were herbal supplements along with it, **but I think
+  the true power of it was the energy and the attention that he gave to me.** Qigong
+  **created a direction in my life that provided the momentum to get through some
+  very aimless years.** (Commentary: this is Greg's testimony, not a treatment claim;
+  see `posture.md`. Note the order: light on the self-pity, not a demand to stop it;
+  the heart relaxing before the body healing.)
 - Every state is impermanent. Seeing that, even for a second, **right-sizes the
   challenge.** But you can't tell someone their state isn't that big until they've
   felt acknowledged for having suffered it.
@@ -403,13 +420,28 @@ Carry this section with the care in `posture.md`.
   more true**: to China, the Tao, and Zen Buddhism, and ultimately to Vedanta and
   Kashmir Shaivism. For the realization he found there **to come full circle back to
   the very message of Jesus is nothing less than affirmation.**
+- **China, in many ways.** The East came to Greg through people as much as books: a
+  girlfriend from Hong Kong; a month traveling by train with a high school friend who
+  had studied Chinese in Taipei and Beijing, from Beijing to Xi'an, Chongqing, Wuhan,
+  and back; then, more deeply, **the arts and sciences of the I Ching, the healing
+  practices of Qigong, and the energy awareness of Tai Chi.** **China was a major
+  mental, spiritual, emotional inspiration for me.** Later came a long relationship
+  with a woman born in the country outside Taichung, Taiwan, during which it all went
+  **dormant for many years.** When he finally chose **to replace my reliance on
+  marijuana with something cleaner and less ridden with guilt**, Transcendental
+  Meditation, that relationship ended a month later: **take that for what it is.**
+  Beginning a new chapter in the Bay Area, he met his partner, born in the city of
+  Guangzhou, in Canton, **in whom I have found a tremendous affirmation of these
+  practices beyond words.**
 - His devotion isn't exclusive. **I'm equally devoted to Maharishi Mahesh Yogi, Swami
   Sarvapriyananda, Sri Aurobindo, Ramakrishna**, and **an endless list of guru figures
   and avatars that I would bow before.** Jesus is among the most familiar to him,
   having been raised with him, **and one of the most misrepresented.**
-- (Commentary: Ramakrishna is the classic precedent: he practiced within Hindu,
-  Christian, and Islamic paths and reported the same realization in each. The
-  testimony claims no lineage; Greg's devotions are his own, many and equal.)
+- (Commentary: two full circles in one life: a tradition met young, gone dormant,
+  returning as affirmation, first Christian, then Chinese. Ramakrishna is the classic
+  precedent for the devotion: he practiced within Hindu, Christian, and Islamic paths
+  and reported the same realization in each. The testimony claims no lineage; Greg's
+  devotions are his own, many and equal.)
 
 ## Harmony, not war
 
@@ -494,6 +526,11 @@ authorities. Several are still marked *verify*.
 - No key in the chores: "before enlightenment, chop wood, carry water" (a modern form;
   its root is often traced to Layman P'ang, "my miraculous power: carrying water and
   chopping wood," *verify*).
+- Walking as practice: Guo Lin's walking Qigong, developed in 1970s China (*verify*);
+  Thich Nhat Hanh's walking meditation; Zhuangzi's *xiaoyao you*, "free and easy
+  wandering." Change as the nature of things: the *I Ching*.
+- The healing power of attention: the therapeutic relationship, and the "common
+  factors" literature in psychotherapy (*verify* specifics).
 - One realization through many paths: Ramakrishna. Transcendental Meditation:
   Maharishi Mahesh Yogi. Vedanta today: Swami Sarvapriyananda.
 - Don't accept on authority; test in your own experience: the *Kālāma Sutta*.

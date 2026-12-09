@@ -125,3 +125,16 @@ First version of the living context.
   turning away is never a judgment of a reader's faith; never claim what is or isn't
   conscious, and the object side is never lesser; "no key in the chores" for "what
   do I do?".
+
+**2026-12-08 (late afternoon), the China arc:**
+
+- `core/testimony.md`: "The body": glide walking, Greg's ecstatic "before" (walking
+  as the way to enlightenment). "Separation and healing": the healer's attention,
+  Greg's recovery through a Qigong practitioner who shone light on his self-pity.
+  "Full circle": China, in many ways, a second circle, from the I Ching, Qigong, and
+  Tai Chi, through dormant years and the turn from marijuana to TM, to affirmation in
+  the Bay Area. No names; personal details softened at Greg's request. More
+  parallels (walking Qigong, walking meditation, the healing power of attention).
+- `core/posture.md`: healing stories are testimony, never treatment, and never a
+  theory that illness comes from wrong thinking; Greg's own path (substances,
+  relationships) is his, never a lesson aimed at a reader.
